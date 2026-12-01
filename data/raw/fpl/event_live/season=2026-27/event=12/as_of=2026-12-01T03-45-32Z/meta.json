@@ -1,0 +1,16 @@
+{
+  "cohort": null,
+  "compressed_bytes": 16169,
+  "connector_version": "1",
+  "content_type": "json",
+  "endpoint": "event_live",
+  "event": 12,
+  "fetched_at": "2026-12-01T03:45:32.579705+00:00",
+  "http_status": 200,
+  "params": {},
+  "raw_bytes": 514558,
+  "season": "2026-27",
+  "sha256": "2f596b8cb3144873e5e94e30446b6458283251c6826183e37312b9dbf25d468f",
+  "source": "fpl",
+  "url": "https://fantasy.premierleague.com/api/event/12/live/"
+}
