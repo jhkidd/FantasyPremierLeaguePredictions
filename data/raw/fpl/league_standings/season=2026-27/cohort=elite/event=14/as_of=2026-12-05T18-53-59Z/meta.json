@@ -1,0 +1,19 @@
+{
+  "cohort": "elite",
+  "compressed_bytes": 2992,
+  "connector_version": "1",
+  "content_type": "json",
+  "endpoint": "league_standings",
+  "event": 14,
+  "fetched_at": "2026-12-05T18:53:59.799562+00:00",
+  "http_status": 200,
+  "params": {
+    "league_id": 314,
+    "page": 2
+  },
+  "raw_bytes": 11197,
+  "season": "2026-27",
+  "sha256": "fcdb2f16870ff5299859207e4ca323bfbb716563ab5c9886b9d3df554a76d320",
+  "source": "fpl",
+  "url": "https://fantasy.premierleague.com/api/leagues-classic/314/standings/?page_standings=2"
+}
