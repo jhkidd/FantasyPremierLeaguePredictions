@@ -1,0 +1,16 @@
+{
+  "cohort": null,
+  "compressed_bytes": 180844,
+  "connector_version": "1",
+  "content_type": "json",
+  "endpoint": "bootstrap_static",
+  "event": null,
+  "fetched_at": "2026-12-09T17:10:40.294907+00:00",
+  "http_status": 200,
+  "params": {},
+  "raw_bytes": 1822369,
+  "season": "2026-27",
+  "sha256": "5b258fd2ed5ff5bac2041fd5a44ce4cf70bc8f76fa26ec15d22a8887dc9cd79b",
+  "source": "fpl",
+  "url": "https://fantasy.premierleague.com/api/bootstrap-static/"
+}
