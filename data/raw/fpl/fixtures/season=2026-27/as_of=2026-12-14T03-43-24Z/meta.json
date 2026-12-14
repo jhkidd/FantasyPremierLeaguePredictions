@@ -1,0 +1,16 @@
+{
+  "cohort": null,
+  "compressed_bytes": 40260,
+  "connector_version": "1",
+  "content_type": "json",
+  "endpoint": "fixtures",
+  "event": null,
+  "fetched_at": "2026-12-14T03:43:24.292976+00:00",
+  "http_status": 200,
+  "params": {},
+  "raw_bytes": 458505,
+  "season": "2026-27",
+  "sha256": "a8af5ab240acaca2b466cb9b44b37be686eb40025681272ebccc663ef96f2dee",
+  "source": "fpl",
+  "url": "https://fantasy.premierleague.com/api/fixtures/"
+}
