@@ -1,0 +1,16 @@
+{
+  "cohort": null,
+  "compressed_bytes": 16168,
+  "connector_version": "1",
+  "content_type": "json",
+  "endpoint": "event_live",
+  "event": 15,
+  "fetched_at": "2026-12-16T03:34:11.315515+00:00",
+  "http_status": 200,
+  "params": {},
+  "raw_bytes": 520206,
+  "season": "2026-27",
+  "sha256": "00e7589fbbc6288a2c4de2e4e7a9b394bd14e64a1990bf143a39b23891e6c429",
+  "source": "fpl",
+  "url": "https://fantasy.premierleague.com/api/event/15/live/"
+}
