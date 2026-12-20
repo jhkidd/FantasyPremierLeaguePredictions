@@ -1,0 +1,18 @@
+{
+  "cohort": null,
+  "compressed_bytes": 1784,
+  "connector_version": "1",
+  "content_type": "json",
+  "endpoint": "entry",
+  "event": null,
+  "fetched_at": "2026-12-20T03:34:12.213271+00:00",
+  "http_status": 200,
+  "params": {
+    "entry_id": 2282251
+  },
+  "raw_bytes": 8117,
+  "season": "2026-27",
+  "sha256": "72f0e7d387e79663f661a6f557563f3445809630a370f715917fbe534e2f1ba5",
+  "source": "fpl",
+  "url": "https://fantasy.premierleague.com/api/entry/2282251/"
+}
