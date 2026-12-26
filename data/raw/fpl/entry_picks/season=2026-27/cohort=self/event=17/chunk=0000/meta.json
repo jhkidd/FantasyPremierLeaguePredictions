@@ -1,0 +1,24 @@
+{
+  "chunk": 0,
+  "cohort": "self",
+  "compressed_bytes": 452,
+  "connector_version": "1",
+  "contaminated_entries": 0,
+  "content_type": "ndjson",
+  "endpoint": "entry_picks",
+  "entry_count": 1,
+  "event": 17,
+  "fetched_at": "2026-12-26T11:35:25.823586+00:00",
+  "http_status": 200,
+  "params": {
+    "entries": [
+      2282251
+    ],
+    "league_id": null
+  },
+  "raw_bytes": 2191,
+  "season": "2026-27",
+  "sha256": "5380f9a6986a30d5f8ac426d494e9e47cdfbeafda6fad8da7ba3193d8cba6907",
+  "source": "fpl",
+  "url": "https://fantasy.premierleague.com/api/entry/{id}/event/17/picks/"
+}
