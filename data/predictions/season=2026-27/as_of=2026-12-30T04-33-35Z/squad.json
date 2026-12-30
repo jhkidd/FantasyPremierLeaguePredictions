@@ -1,0 +1,301 @@
+{
+  "season": "2026-27",
+  "as_of": "2026-12-30T04:33:35Z",
+  "budget": 100.0,
+  "total_price": 98.80000000000001,
+  "total_predicted_points": 45.94543974674499,
+  "squad": [
+    {
+      "player_id": 8,
+      "name": "Calafiori",
+      "team_id": 1,
+      "team_name": "ARS",
+      "position": "DEF",
+      "price": 5.9,
+      "predicted_points": 2.4998869041800145
+    },
+    {
+      "player_id": 12,
+      "name": "Saka",
+      "team_id": 1,
+      "team_name": "ARS",
+      "position": "MID",
+      "price": 9.600000000000001,
+      "predicted_points": 3.141056930975705
+    },
+    {
+      "player_id": 26,
+      "name": "Havertz",
+      "team_id": 1,
+      "team_name": "ARS",
+      "position": "FWD",
+      "price": 7.6000000000000005,
+      "predicted_points": 3.374371550084848
+    },
+    {
+      "player_id": 28,
+      "name": "Martinez",
+      "team_id": 6,
+      "team_name": "CHE",
+      "position": "GK",
+      "price": 5.0,
+      "predicted_points": 3.2698194136171397
+    },
+    {
+      "player_id": 93,
+      "name": "Schuster",
+      "team_id": 4,
+      "team_name": "BRE",
+      "position": "DEF",
+      "price": 4.5,
+      "predicted_points": 2.506950065149984
+    },
+    {
+      "player_id": 94,
+      "name": "Schade",
+      "team_id": 4,
+      "team_name": "BRE",
+      "position": "MID",
+      "price": 6.2,
+      "predicted_points": 3.5089066037890952
+    },
+    {
+      "player_id": 305,
+      "name": "Davis",
+      "team_id": 12,
+      "team_name": "IPS",
+      "position": "DEF",
+      "price": 4.0,
+      "predicted_points": 2.6141108726605577
+    },
+    {
+      "player_id": 379,
+      "name": "Isak",
+      "team_id": 14,
+      "team_name": "LIV",
+      "position": "FWD",
+      "price": 9.1,
+      "predicted_points": 3.4280599105232965
+    },
+    {
+      "player_id": 412,
+      "name": "Lammens",
+      "team_id": 16,
+      "team_name": "MUN",
+      "position": "GK",
+      "price": 4.9,
+      "predicted_points": 3.246086485922661
+    },
+    {
+      "player_id": 426,
+      "name": "B.Fernandes",
+      "team_id": 16,
+      "team_name": "MUN",
+      "position": "MID",
+      "price": 11.9,
+      "predicted_points": 3.1676320893994303
+    },
+    {
+      "player_id": 449,
+      "name": "Hall",
+      "team_id": 17,
+      "team_name": "NEW",
+      "position": "DEF",
+      "price": 5.300000000000001,
+      "predicted_points": 2.5624859941620355
+    },
+    {
+      "player_id": 453,
+      "name": "Barnes",
+      "team_id": 17,
+      "team_name": "NEW",
+      "position": "MID",
+      "price": 6.1000000000000005,
+      "predicted_points": 3.3284458828139396
+    },
+    {
+      "player_id": 469,
+      "name": "N.Williams",
+      "team_id": 18,
+      "team_name": "NFO",
+      "position": "DEF",
+      "price": 5.0,
+      "predicted_points": 2.510911900388313
+    },
+    {
+      "player_id": 480,
+      "name": "Gibbs-White",
+      "team_id": 18,
+      "team_name": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "predicted_points": 3.1049190042930572
+    },
+    {
+      "player_id": 552,
+      "name": "Brobbey",
+      "team_id": 20,
+      "team_name": "SUN",
+      "position": "FWD",
+      "price": 5.7,
+      "predicted_points": 3.6817961387849083
+    }
+  ],
+  "starting_xi": [
+    {
+      "player_id": 28,
+      "name": "Martinez",
+      "team_id": 6,
+      "team_name": "CHE",
+      "position": "GK",
+      "price": 5.0,
+      "predicted_points": 3.2698194136171397
+    },
+    {
+      "player_id": 12,
+      "name": "Saka",
+      "team_id": 1,
+      "team_name": "ARS",
+      "position": "MID",
+      "price": 9.600000000000001,
+      "predicted_points": 3.141056930975705
+    },
+    {
+      "player_id": 26,
+      "name": "Havertz",
+      "team_id": 1,
+      "team_name": "ARS",
+      "position": "FWD",
+      "price": 7.6000000000000005,
+      "predicted_points": 3.374371550084848
+    },
+    {
+      "player_id": 94,
+      "name": "Schade",
+      "team_id": 4,
+      "team_name": "BRE",
+      "position": "MID",
+      "price": 6.2,
+      "predicted_points": 3.5089066037890952
+    },
+    {
+      "player_id": 305,
+      "name": "Davis",
+      "team_id": 12,
+      "team_name": "IPS",
+      "position": "DEF",
+      "price": 4.0,
+      "predicted_points": 2.6141108726605577
+    },
+    {
+      "player_id": 379,
+      "name": "Isak",
+      "team_id": 14,
+      "team_name": "LIV",
+      "position": "FWD",
+      "price": 9.1,
+      "predicted_points": 3.4280599105232965
+    },
+    {
+      "player_id": 426,
+      "name": "B.Fernandes",
+      "team_id": 16,
+      "team_name": "MUN",
+      "position": "MID",
+      "price": 11.9,
+      "predicted_points": 3.1676320893994303
+    },
+    {
+      "player_id": 449,
+      "name": "Hall",
+      "team_id": 17,
+      "team_name": "NEW",
+      "position": "DEF",
+      "price": 5.300000000000001,
+      "predicted_points": 2.5624859941620355
+    },
+    {
+      "player_id": 453,
+      "name": "Barnes",
+      "team_id": 17,
+      "team_name": "NEW",
+      "position": "MID",
+      "price": 6.1000000000000005,
+      "predicted_points": 3.3284458828139396
+    },
+    {
+      "player_id": 469,
+      "name": "N.Williams",
+      "team_id": 18,
+      "team_name": "NFO",
+      "position": "DEF",
+      "price": 5.0,
+      "predicted_points": 2.510911900388313
+    },
+    {
+      "player_id": 552,
+      "name": "Brobbey",
+      "team_id": 20,
+      "team_name": "SUN",
+      "position": "FWD",
+      "price": 5.7,
+      "predicted_points": 3.6817961387849083
+    }
+  ],
+  "bench": [
+    {
+      "player_id": 412,
+      "name": "Lammens",
+      "team_id": 16,
+      "team_name": "MUN",
+      "position": "GK",
+      "price": 4.9,
+      "predicted_points": 3.246086485922661
+    },
+    {
+      "player_id": 480,
+      "name": "Gibbs-White",
+      "team_id": 18,
+      "team_name": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "predicted_points": 3.1049190042930572
+    },
+    {
+      "player_id": 93,
+      "name": "Schuster",
+      "team_id": 4,
+      "team_name": "BRE",
+      "position": "DEF",
+      "price": 4.5,
+      "predicted_points": 2.506950065149984
+    },
+    {
+      "player_id": 8,
+      "name": "Calafiori",
+      "team_id": 1,
+      "team_name": "ARS",
+      "position": "DEF",
+      "price": 5.9,
+      "predicted_points": 2.4998869041800145
+    }
+  ],
+  "captain": {
+    "player_id": 552,
+    "name": "Brobbey",
+    "team_id": 20,
+    "team_name": "SUN",
+    "position": "FWD",
+    "price": 5.7,
+    "predicted_points": 3.6817961387849083
+  },
+  "vice_captain": {
+    "player_id": 94,
+    "name": "Schade",
+    "team_id": 4,
+    "team_name": "BRE",
+    "position": "MID",
+    "price": 6.2,
+    "predicted_points": 3.5089066037890952
+  }
+}
