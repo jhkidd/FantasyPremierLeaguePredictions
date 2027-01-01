@@ -1,0 +1,16 @@
+{
+  "cohort": null,
+  "compressed_bytes": 22519,
+  "connector_version": "1",
+  "content_type": "csv",
+  "endpoint": "matches_and_odds",
+  "event": null,
+  "fetched_at": "2027-01-01T03:36:33.878996+00:00",
+  "http_status": 200,
+  "params": {},
+  "raw_bytes": 87971,
+  "season": "2026-27",
+  "sha256": "7e6f8debef4dd8bd4b368e81e485e163b89f7b40ad316f304a11df77395e8236",
+  "source": "footballdata",
+  "url": "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
+}
